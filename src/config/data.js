@@ -256,7 +256,7 @@ const services = [
   {
     title: "Full-stack engineering",
     description:
-      "Product-ready apps with React and Python or Node back ends (FastAPI, Flask, Express), with pragmatic API design—auth, real-time channels, and deployment pipelines when you need them.",
+      "Product-ready web platforms with React and Python or Node back ends (FastAPI, Flask, Express), with pragmatic API design—auth, real-time channels, and deployment pipelines when you need them.",
   },
   {
     title: "Robotics & ROS integration",

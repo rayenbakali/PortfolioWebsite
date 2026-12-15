@@ -153,7 +153,7 @@ function TitleScreen({ onStart }) {
 
         <div className="dialog">
           <p>
-            <span className="amber">▶</span> I build real-time web apps and the software that drives
+            <span className="amber">▶</span> I build real-time web platforms and the software that drives
             laser-weeding robots in the field. Equal parts React, ROS2, and pixel-pushing.
           </p>
         </div>
