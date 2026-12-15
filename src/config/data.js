@@ -30,7 +30,7 @@ const experiences = [
       },
       {
         label: "Operator dashboards",
-        text: "Developed field monitoring and control UIs with React, Flask, and WebSockets.",
+        text: "Built field monitoring and control UIs with React, FastAPI, Flask, and WebSockets.",
       },
       {
         label: "Multi-actor sockets",
@@ -45,10 +45,10 @@ const experiences = [
         text: "Cut latency and hardened the system for real-time robotic operations in field conditions.",
       },
     ],
-    technologies: ["React", "Python", "Flask", "ROS2", "WebSockets", "GPS/RTK"],
+    technologies: ["React", "Python", "FastAPI", "Flask", "ROS2", "WebSockets", "GPS/RTK"],
   },
   {
-    title: "Full Stack Developer | UI/UX",
+    title: "Full Stack Engineer | UI/UX",
     company: "Darido",
     companyUrl: "https://darido.net",
     logo: "/partners/darido.png",
@@ -59,7 +59,7 @@ const experiences = [
     highlights: [
       {
         label: "Full-stack storefront",
-        text: "Developed the e-commerce site on React, Express, Node, and MongoDB.",
+        text: "Built the e-commerce site on React, Express, Node, and MongoDB.",
       },
       {
         label: "#1 search rankings",
@@ -77,7 +77,7 @@ const experiences = [
     technologies: ["React", "Express.js", "MongoDB", "Node.js", "SEO", "Lighthouse"],
   },
   {
-    title: "Full Stack Developer, Intern",
+    title: "Full Stack Engineer, Intern",
     company: "National Television Broadcasting Office",
     companyUrl: "https://www.telediffusion.net.tn/",
     location: "Tunis, Tunisia",
@@ -87,7 +87,7 @@ const experiences = [
     highlights: [
       {
         label: "ONT website",
-        text: "Developed the public landing page with a custom chatbot API.",
+        text: "Built the public landing page with a custom chatbot API.",
       },
       {
         label: "Frequency management platform",
@@ -97,14 +97,14 @@ const experiences = [
     technologies: ["React", "Node.js", "Express", "MongoDB", "Google Maps API"],
   },
   {
-    title: "Freelance Designer & Developer",
+    title: "Freelance Designer & Engineer",
     company: "Upwork",
     companyUrl: links.upwork,
     location: "Remote",
     period: "Jan 2020 - Present",
     current: true,
     description:
-      "Independent design and development work for clients on Upwork, from brand identity to production websites.",
+      "Independent design and engineering work for clients on Upwork, from brand identity to production websites.",
     highlights: [
       {
         label: "Brand identity",
@@ -130,7 +130,7 @@ const experiences = [
 const skills = [
   {
     label: "Languages & frameworks",
-    items: ["JavaScript", "Python", "React", "Next.js", "Angular", "Node.js", "Express", "Zustand", "ROS2"],
+    items: ["JavaScript", "Python", "React", "Next.js", "Angular", "Node.js", "Express", "FastAPI", "Flask", "Zustand", "ROS2"],
   },
   {
     label: "Data",
@@ -138,7 +138,7 @@ const skills = [
   },
   {
     label: "Practices",
-    items: ["DevOps", "CI/CD", "Jest", "Unit testing", "OOP", "Git", "SEO"],
+    items: ["DevOps", "Docker", "CI/CD", "Jest", "Unit testing", "OOP", "Git", "SEO"],
   },
   {
     label: "Design",
@@ -169,6 +169,20 @@ const education = [
 
 const achievements = [
   {
+    title: "1st place, Tech Makers Hackathon",
+    detail: "Amsterdam · built with two robotic arms",
+    date: "Oct 2026",
+    featured: true,
+  },
+  {
+    title: "DevOps certification",
+    detail: "KodeKloud",
+  },
+  {
+    title: "Docker certification",
+    detail: "KodeKloud",
+  },
+  {
     title: "Second prize, best SDG project",
     detail: "Hackathon organized by SSD Team",
     date: "Mar 2023",
@@ -194,9 +208,9 @@ const projects = [
   {
     title: "Agricultural robotics console",
     description:
-      "Operations dashboard for field robots: live telemetry, mission control, and alerts. Flask and ROS2 on the backend with a React front end tuned for low-latency updates.",
+      "Operations dashboard for field robots: live telemetry, mission control, and alerts. FastAPI, Flask, and ROS2 on the backend with a React front end tuned for low-latency updates.",
     image: "",
-    technologies: ["React", "Flask", "ROS2", "WebSockets", "Python"],
+    technologies: ["React", "FastAPI", "Flask", "ROS2", "WebSockets", "Python"],
     liveUrl: "https://tor.ag",
     githubUrl: "",
   },
@@ -240,9 +254,9 @@ const projects = [
 
 const services = [
   {
-    title: "Full-stack web development",
+    title: "Full-stack engineering",
     description:
-      "Product-ready apps with React, Node, and pragmatic API design—auth, real-time channels, and deployment pipelines when you need them.",
+      "Product-ready apps with React and Python or Node back ends (FastAPI, Flask, Express), with pragmatic API design—auth, real-time channels, and deployment pipelines when you need them.",
   },
   {
     title: "Robotics & ROS integration",
@@ -286,7 +300,7 @@ const partnershipHighlights = [
   },
   {
     label: "Agencies & startups",
-    detail: "Landing pages, design systems, and handoff that developers can run with.",
+    detail: "Landing pages, design systems, and handoff that engineering teams can run with.",
   },
   {
     label: "Open collaboration",

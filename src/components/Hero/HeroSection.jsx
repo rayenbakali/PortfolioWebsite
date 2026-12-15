@@ -37,7 +37,7 @@ const HeroSection = ({ introDone = true }) => {
           </motion.span>
         </h1>
         <p className="mt-6 max-w-2xl px-1 text-base text-pretty sm:px-4 md:text-lg">
-          I&apos;m a full-stack software engineer in Utrecht, building real-time web
+          I&apos;m a full-stack software engineer based in Tilburg, building real-time web
           apps and robotics interfaces, and a freelance graphic designer on the side.
         </p>
         <div className="mt-10 flex w-full flex-col items-stretch justify-center gap-3 sm:mt-12 sm:flex-row sm:items-center sm:gap-4">
